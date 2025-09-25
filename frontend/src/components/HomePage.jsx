@@ -51,6 +51,9 @@ const HomePage = () => {
         isOpen={showDonationModal} 
         onClose={() => setShowDonationModal(false)} 
       />
+
+      {/* Chat Support */}
+      <ChatSupport />
     </div>
   );
 };
