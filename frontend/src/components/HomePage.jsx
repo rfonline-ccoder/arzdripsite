@@ -25,7 +25,7 @@ const HomePage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-black relative overflow-hidden">
+    <div className="min-h-screen bg-black relative">
       {/* Background Video */}
       <div className="fixed inset-0 w-full h-full z-0">
         <iframe
