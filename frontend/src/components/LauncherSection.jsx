@@ -8,7 +8,7 @@ const LauncherSection = () => {
   const deviceData = {
     pc: {
       title: 'ПК версия',
-      image: '/api/placeholder/500/300', // Will be replaced with actual laptop image
+      image: 'https://images.unsplash.com/photo-1640955014216-75201056c829?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxsYXB0b3AlMjBnYW1pbmd8ZW58MHx8fHwxNzU4ODIwOTYzfDA&ixlib=rb-4.1.0&q=85',
       requirements: [
         'Windows 10/11',
         'RAM: 4GB+',
@@ -19,7 +19,7 @@ const LauncherSection = () => {
     },
     mobile: {
       title: 'Мобильная версия',
-      image: '/api/placeholder/300/500', // Will be replaced with actual phone image
+      image: 'https://images.unsplash.com/photo-1688986760609-47835488547a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxzbWFydHBob25lJTIwZ2FtaW5nfGVufDB8fHx8MTc1ODgyMDk2OXww&ixlib=rb-4.1.0&q=85',
       requirements: [
         'Android 8.0+',
         'RAM: 3GB+',
