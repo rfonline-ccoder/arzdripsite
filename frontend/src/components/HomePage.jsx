@@ -3,6 +3,7 @@ import Header from './Header';
 import HeroSection from './HeroSection';
 import LauncherSection from './LauncherSection';
 import DonationModal from './DonationModal';
+import ChatSupport from './ChatSupport';
 
 const HomePage = () => {
   const [showDonationModal, setShowDonationModal] = useState(false);
